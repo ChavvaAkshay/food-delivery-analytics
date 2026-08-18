@@ -1,0 +1,63 @@
+==============================================================
+FOOD DELIVERY APP ANALYTICS — SUMMARY REPORT
+==============================================================
+Total orders analyzed: 2,500
+Date range: 2025-01-01 to 2025-12-30
+Total GMV (final amount): ₹768,092.90
+Average order value: ₹307.24
+Average delivery time: 31.4 min
+Average customer rating: 3.85 / 5
+
+Top cuisines by revenue:
+  North Indian    ₹174,716.31  (439 orders)
+  Biryani         ₹138,627.63  (381 orders)
+  Chinese         ₹116,540.82  (334 orders)
+  South Indian    ₹92,262.07  (369 orders)
+  Italian         ₹89,447.31  (215 orders)
+  Fast Food       ₹69,567.42  (316 orders)
+  Desserts        ₹41,567.19  (211 orders)
+  Healthy Food    ₹28,592.35  (102 orders)
+  Beverages       ₹16,771.80  (133 orders)
+
+Peak ordering hour: 19:00 (291 orders)
+
+Revenue by city:
+  Hyderabad    ₹167,286.32
+  Bengaluru    ₹157,253.28
+  Mumbai       ₹133,640.43
+  Delhi        ₹127,758.33
+  Pune         ₹93,117.05
+  Chennai      ₹89,037.49
+
+Weekday vs Weekend comparison:
+         count        mean        sum
+Weekday   1414  301.532362  426366.76
+Weekend   1086  314.664954  341726.14
+Weekend average order value is 4.4% higher than weekdays.
+
+Platform comparison:
+                  orders  avg_order_value  avg_rating  avg_delivery_min
+platform                                                               
+Swiggy-style App    1113           309.21        3.83             31.72
+Zomato-style App    1387           305.65        3.86             31.10
+
+Correlation between delivery time and customer rating: -0.013
+
+Average rating by delivery-time bucket:
+delivery_bucket
+<20 min      3.695971
+20-30 min    3.876975
+30-40 min    3.913900
+40-50 min    3.718475
+50+ min      3.583333
+
+Veg orders: 55.3% | Non-veg orders: 44.7%
+
+KEY INSIGHTS
+--------------------------------------------------------------
+1. 'North Indian' is the top revenue-generating cuisine (₹174,716, 439 orders).
+2. Demand peaks around 19:00, aligning with a meal-time ordering window — useful for staffing and promo timing.
+3. 'Hyderabad' leads city-wise revenue (21.8% of total GMV).
+4. Weekend orders run 4.4% higher in average value than weekdays.
+5. 'Zomato-style App' drives more order volume in this dataset (1387 vs 1113 orders).
+6. Delivery time shows only a weak relationship with rating (r = -0.01) in this data.
